@@ -43,5 +43,43 @@ NeuronBlade implements 19 abliteration techniques (including 5 novel approaches)
 
 ---
 
+## Architecture
+
+```
+neuronblade.py          # Rich CLI interface
+src/
+├── model_loader.py     # Model loading, weight access, text generation
+├── concept_probe.py    # Basic concept direction probing
+├── advanced_probe.py   # Advanced multi-strategy probing (activation diff, logit attribution)
+├── architecture.py     # Qwen3.5 hybrid architecture helpers
+├── evaluator.py        # Name bias, perplexity, and reasoning evaluation
+├── harness.py          # A/B test harness
+├── exporter.py         # GGUF export via llama.cpp
+└── techniques/         # 19 abliteration techniques
+    ├── base.py                         # Abstract base class
+    ├── norm_preserving_biprojection.py # Tier 1: Required
+    ├── single_pass_deterministic.py    # Tier 1: Required
+    ├── directional_ablation.py         # Tier 2: Standard
+    ├── orthogonal_projection.py        # Tier 2: Best traditional technique
+    ├── embedding_surgery.py            # Tier 2: Best overall (near-lossless)
+    ├── activation_steering.py          # Tier 2
+    ├── rank1_perturbation.py           # Tier 2
+    ├── spectral_filtering.py           # Tier 2
+    ├── harmonic_dampening.py           # Novel: FFT-based, PPL-improving!
+    ├── phase_rotation.py               # Novel: Rotation in concept space
+    ├── gradient_echo.py                # Novel: Gradient approximation
+    ├── synaptic_rerouting.py           # Novel: SVD-based pathway modification
+    ├── spectral_antibody.py            # Novel: Spectral immune response
+    ├── selective_attention_pruning.py  # Tier 3
+    ├── anti_lora.py                    # Tier 3
+    ├── activation_clamping.py          # Tier 3
+    ├── mlp_gate_modulation.py          # Tier 3
+    ├── weight_interpolation.py         # Tier 3
+    └── combined.py                     # Meta: Multi-technique combiner
+```
+
+---
+
 ## License
 MIT License — Copyright (c) 2025 g023 (github.com/g023)
+

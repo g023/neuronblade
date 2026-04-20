@@ -2,6 +2,8 @@
 NeuronBlade implements 19 abliteration techniques (including 5 novel approaches) to remove common elements that LLMs generate repetitively, with minimal damage to the underlying model's reasoning, perplexity, and general capabilities. Built for Qwen3.5-4B's hybrid linear/full-attention architecture.
 ---
 
+Results can be found here: (https://huggingface.co/g023/NeuronBlade-Qwen3.5-4B/)
+
 **Winning technique**: Embedding Surgery (0.8) + Harmonic Dampening + Orthogonal Projection (top 4 layers)
 
 ---

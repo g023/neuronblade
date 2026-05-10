@@ -6,6 +6,8 @@ Results can be found here: (https://huggingface.co/g023/NeuronBlade-Qwen3.5-4B/)
 
 **Winning technique**: Embedding Surgery (0.8) + Harmonic Dampening + Orthogonal Projection (top 4 layers)
 
+**Status:** On hold for now while I focus on other priorities. It was mostly to remove the names in the LLM that were trained in for the stories.
+
 ---
 
 ### Key Discoveries
